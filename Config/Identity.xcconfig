@@ -1,0 +1,3 @@
+// 在这里设置已注册的 App ID 前缀，两个 target 共用同一组标识。
+CAPTURE_BUNDLE_ID = com.jieye.ScrollStitch
+CAPTURE_APP_GROUP = group.$(CAPTURE_BUNDLE_ID)
